@@ -62,10 +62,10 @@ NOTE: NetApp使用 Microsoft Entra ID 作為特定於支援和授權的身份驗
 成功登入後， NetApp將儲存 NSS 使用者名稱。
 
 +
-這是系統產生的與您的電子郵件地址對應的 ID。您可以在 *NSS Management* 頁面的 image:icon-nss-menu.png["三個水平點的圖標"] 選單中找到您的電子郵件地址。
+這是系統產生的與您的電子郵件地址對應的 ID。您可以在 *NSS Management* 頁面的 image:icon-action.png["三個水平點的圖標"] 選單中找到您的電子郵件地址。
 
 +
-** 如果您需要刷新登入憑證令牌，image:icon-nss-menu.png["三個水平點的圖標"] 選單中還有一個「更新憑證」選項。
+** 如果您需要刷新登入憑證令牌，image:icon-action.png["三個水平點的圖標"] 選單中還有一個「更新憑證」選項。
 +
 使用此選項將提示您重新登入。請注意，這些帳戶的權杖將在 90 天後過期。屆時您將收到通知提醒。
 
