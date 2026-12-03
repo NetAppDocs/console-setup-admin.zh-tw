@@ -1160,7 +1160,6 @@
   <block id="7fe4c05710aa3ce341a005ab26b2dfdf" category="list-text">對於Cloud Volumes ONTAP，僅支援基於容量的許可。</block>
   <block id="a5d9109cf2a557dd2c28d954ee774fd8" category="list-text">在 Azure 中，不支援與政府區域簽訂年度合約。</block>
   <block id="b650b6a0e30782e5c59c3db6f2644347" category="list-text">BYOL</block>
-  <block id="762e4ad93da7526b1209d0aed9dd1b9d" category="paragraph">對於Cloud Volumes ONTAP，BYOL 支援基於容量的授權和基於節點的授權。</block>
   <block id="838ac5ba738d283ecc822963f2f2d06a" category="list-text">如何開始使用受限模式</block>
   <block id="999ae70b12514c648b606bf0f3afabcb" category="inline-link-macro">了解如何開始使用受限模式</block>
   <block id="aa200c19289e5050e77edc0bccc67c2b" category="cell">產品領域</block>
@@ -5253,9 +5252,7 @@
   <block id="a00e8da6f2ef49b19a8e29dabe72308c" category="cell">是的*（如果是從 ONTAP 內部部署複製到 ONTAP 內部部署，則不需要）</block>
   <block id="cfab1ba8c67c7c838db98d666f02a132" category="cell">--</block>
   <block id="f4c24ff9a6eed35a6103620418728351" category="list-text">私密模式僅支援 BYOL。</block>
-  <block id="060238ee46c683d291e5e6499562da94" category="paragraph">對於 Cloud Volumes ONTAP BYOL ，僅支援基於節點的授權。不支援基於容量的授權。由於無法使用對外網際網路連線，您需要在 Console 中手動上傳 Cloud Volumes ONTAP 授權檔案。</block>
   <block id="5f9f1c95fd759ee94e03d75b38ad2687" category="inline-link">了解如何新增 Licenses</block>
-  <block id="2930700c460007635353231a13984ee4" category="paragraph"><block ref="2930700c460007635353231a13984ee4" category="inline-link-rx"></block></block>
   <block id="c5aed2c864c903761bd0e24c92279350" category="list-text">私有模式已安裝在內部部署環境</block>
   <block id="1c6c64dc92029867c550924bc606f7a7" category="list-text">在私有模式下，NetApp Backup and Recovery 僅支援 ONTAP 磁碟區資料的備份和還原。<block ref="764b29f6c7a40f8d3e7ca63270cbd6c5" category="inline-link-rx"></block></block>
   <block id="1b021f96102834ba370c95f2fe7f48a9" category="list-text">不支援應用程式資料和虛擬機器資料的備份和還原。</block>
@@ -6801,4 +6798,6 @@
   <block id="71a46466d77d0cd5d50207eac1b0c7fb" category="cell">NetApp Console 應用程式（網際網路或虛擬機器存取）</block>
   <block id="9fa7efb17129a6005852b17bc36e6f80" category="cell">Console 本機部署 VM</block>
   <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">管理流量會保留在您的環境中，但 AutoSupport 訊息、備份至 Amazon S3 或 Azure Blob Storage 的 Backup and Recovery 備份，以及對您所設定之大型語言模型端點的請求除外</block>
+  <block id="bbb18ca21baab0f669c95eaeb534b782" category="paragraph">對於 Cloud Volumes ONTAP，BYOL 僅支援以容量為基礎的授權。</block>
+  <block id="dc95dbabe56c5787e70ac3ecfa6fafe5" category="paragraph"><block ref="dc95dbabe56c5787e70ac3ecfa6fafe5" category="inline-link-rx"></block></block>
 </blocks>

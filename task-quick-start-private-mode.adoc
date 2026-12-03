@@ -94,7 +94,7 @@ Licenses and subscriptions 管理
 * 私密模式僅支援 BYOL。
 
 
-https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-manage-node-licenses.html#add-unassigned-licenses["了解如何新增 Licenses"^]
+https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-manage-capacity-licenses.html#how-licenses-are-added-to-netapp-console["了解如何新增 Licenses"^]
 | 不 
 
 
